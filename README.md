@@ -28,7 +28,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [FAQ accordion](https://your-solution-url.com)
+- Solution URL: [FAQ accordion](https://brenda-magg.github.io/faq-accordion/)
 
 ## My process
 
